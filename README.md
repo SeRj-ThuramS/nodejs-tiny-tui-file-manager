@@ -2,6 +2,9 @@
 
 A lightweight, Midnight Commander-inspired dual-pane file manager for the terminal built with Node.js.
 
+![Main program window](https://github.com/SeRj-ThuramS/nodejs-tiny-tui-file-manager/blob/master/images/1.png?raw=true "Main program window")
+
+
 ## Features
 
 - **Dual-Pane Interface**: Browse two directories side-by-side (`process.cwd()` on the left and `os.homedir()` on the right by default).
