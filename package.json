@@ -1,0 +1,33 @@
+{
+  "name": "@tiny-tui/file-manager",
+  "version": "0.1.0",
+  "description": "Terminal file manager built with tiny-tui",
+  "type": "module",
+  "main": "./app.js",
+  "scripts": {
+    "start": "node ./app.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "tui",
+    "cli",
+    "terminal",
+    "file-manager",
+    "tiny-tui"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SeRj-ThuramS/nodejs-tiny-tui-file-manager"
+  },
+  "homepage": "https://github.com/SeRj-ThuramS/nodejs-tiny-tui-file-manager",
+  "bugs": {
+    "url": "https://github.com/SeRj-ThuramS/nodejs-tiny-tui-file-manager/issues"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "tiny-tui": "^1.0.2"
+  }
+}
